@@ -4,6 +4,8 @@ Official Homebrew tap for [CommitWit](https://github.com/commitwit/commitwit).
 
 ## Install
 
+Install with `brew install commitwit/tap/commitwit`.
+
 ```bash
 brew install commitwit/tap/commitwit
 ```
